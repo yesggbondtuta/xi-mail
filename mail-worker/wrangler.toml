@@ -39,8 +39,8 @@ orm_log = false
 # 使用 Resend 收信时，在系统设置中填写 Webhook 签名密钥。
 
 # 仅在后台启用 Cloudflare Email 发件服务时才需要此绑定。
-# [[send_email]]
-# name = "EMAIL"
+[[send_email]]
+name = "EMAIL"
 
 # 如需将附件存入 R2 而非 KV，再添加此绑定。
 # [[r2_buckets]]
