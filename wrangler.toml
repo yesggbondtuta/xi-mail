@@ -32,8 +32,8 @@ orm_log = false
 # admin、jwt_secret、init_secret 在 Cloudflare Settings 填写，不要写进仓库。
 
 # 仅在后台启用 Cloudflare Email 发件时才需要。
-# [[send_email]]
-# name = "EMAIL"
+[[send_email]]
+name = "EMAIL"
 
 # 附件存 R2 时再添加。
 # [[r2_buckets]]
