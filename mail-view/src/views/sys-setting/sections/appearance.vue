@@ -164,6 +164,7 @@ async function chooseLoader(style) {
 const customColor = ref(isCustomTheme(setting.value.colorTheme) ? setting.value.colorTheme : '#6366f1')
 
 const colorThemes = [
+  { id: 'prism', background: 'linear-gradient(135deg,#f43f5e,#f59e0b,#84cc16,#06b6d4,#6366f1,#d946ef)', label: 'Prism 棱镜' },
   { id: 'indigo',  background: 'linear-gradient(135deg, #6366f1, #4f46e5)', label: 'Indigo'  },
   { id: 'rose',    background: 'linear-gradient(135deg, #f43f5e, #e11d48)', label: 'Rose'    },
   { id: 'emerald', background: 'linear-gradient(135deg, #10b981, #059669)', label: 'Emerald' },
