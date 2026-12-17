@@ -479,7 +479,7 @@ const settingService = {
 			minEmailPrefix: settingRow.minEmailPrefix,
 			regKeyHint: settingRow.regKeyHint || '',
 			regKeyLink: settingRow.regKeyLink || '',
-			colorTheme: settingRow.colorTheme || 'indigo',
+			colorTheme: settingRow.colorTheme || 'prism',
 			loginTemplate: normalizeLoginTemplate(settingRow.loginTemplate),
 		};
 	},
