@@ -62,7 +62,7 @@ export const setting = sqliteTable('setting', {
 	regKeyHint: text('reg_key_hint').default('').notNull(),
 	regKeyLink: text('reg_key_link').default('').notNull(),
 	managedDomains: text('managed_domains').default('').notNull(),
-	colorTheme: text('color_theme').default('indigo').notNull(),
+	colorTheme: text('color_theme').default('prism').notNull(),
 	loginTemplate: text('login_template').default('gradient').notNull(),
 	layoutMode: text('layout_mode').default('default').notNull(),
 	autoCleanDays: integer('auto_clean_days').default(0).notNull(),
