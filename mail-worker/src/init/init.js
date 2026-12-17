@@ -169,7 +169,7 @@ const dbInit = {
 
 	async v3_7DB(c) {
 		try {
-			await c.env.db.prepare(`ALTER TABLE setting ADD COLUMN color_theme TEXT NOT NULL DEFAULT 'indigo';`).run();
+			await c.env.db.prepare(`ALTER TABLE setting ADD COLUMN color_theme text NOT NULL DEFAULT 'prism';`).run();
 		} catch (e) {}
 		try {
 			await c.env.db.prepare(`ALTER TABLE setting ADD COLUMN login_template TEXT NOT NULL DEFAULT 'gradient';`).run();
